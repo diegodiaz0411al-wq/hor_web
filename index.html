@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horario y Carga Académica</title>
+    
+    <link href="bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        /* Fuentes tomadas del sistema operativo (Sin internet) */
+        .fuente-titulo {
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', Arial, sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .fuente-cuerpo {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        
+        .fuente-codigo {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #e9ecef;
+            padding: 3px 7px;
+            border-radius: 4px;
+            font-size: 0.95rem;
+            color: #d63384;
+            font-weight: bold;
+        }
+
+        /* Estilos generales */
+        body {
+            background-color: #f1f5f9;
+            padding-top: 2rem;
+            padding-bottom: 2rem;
+        }
+
+        .card-header-custom {
+            background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+            color: white;
+            border-radius: 12px 12px 0 0 !important;
+            padding: 1.5rem;
+        }
+
+        .table-custom th {
+            background-color: #212529;
+            color: white;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        .table-custom td {
+            vertical-align: middle;
+            text-align: center;
+        }
+
+        .text-start-custom {
+            text-align: left !important;
+        }
+
+        .form-check-input:checked {
+            background-color: #198754;
+            border-color: #198754;
+        }
+    </style>
+</head>
+<body class="fuente-cuerpo">
+
+    <div class="container">
+        
+        <div class="card shadow-lg border-0 rounded-4">
+            
+            <div class="card-header card-header-custom text-center">
+                <h1 class="fuente-titulo h2 mb-0">Instituto Tecnológico</h1>
+                <p class="mb-0 mt-2 text-white-50">Departamento de Ingeniería en Sistemas Computacionales</p>
+            </div>
+
+            <div class="card-body p-4 p-md-5">
+                
+                <div class="alert alert-secondary border-0 shadow-sm mb-4">
+                    <div class="row align-items-center text-center text-md-start">
+                        <div class="col-md-6 mb-2 mb-md-0">
+                            <h4 class="fuente-titulo text-dark mb-1">Jose Diego Díaz López</h4>
+                            <span class="badge bg-primary fs-6">Estudiante Activo</span>
+                        </div>
+                        <div class="col-md-6 text-md-end">
+                            <p class="mb-1"><strong>Grupo:</strong> 8vo Semestre</p>
+                            <p class="mb-0"><strong>Matrícula:</strong> <span class="fuente-codigo">22001903</span></p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="fuente-titulo h4 text-secondary mb-3 border-bottom pb-2">Horario y Seguimiento de Unidades</h3>
+
+                <div class="table-responsive">
+                    <table class="table table-hover table-bordered table-custom shadow-sm">
+                        <thead>
+                            <tr>
+                                <th rowspan="2">Clave</th>
+                                <th rowspan="2" class="text-start-custom">Materia</th>
+                                <th colspan="5">Horario Semanal</th>
+                                <th colspan="5" class="bg-primary">5 Unidades Temáticas</th>
+                            </tr>
+                            <tr>
+                                <th>Lun</th>
+                                <th>Mar</th>
+                                <th>Mié</th>
+                                <th>Jue</th>
+                                <th>Vie</th>
+                                <th class="bg-light text-dark border-bottom-0">U1</th>
+                                <th class="bg-light text-dark border-bottom-0">U2</th>
+                                <th class="bg-light text-dark border-bottom-0">U3</th>
+                                <th class="bg-light text-dark border-bottom-0">U4</th>
+                                <th class="bg-light text-dark border-bottom-0">U5</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="fuente-codigo">IS-401</span></td>
+                                <td class="text-start-custom fw-bold">Ingeniería de Software (Scrum)</td>
+                                <td>08:00</td><td>08:00</td><td>08:00</td><td>-</td><td>08:00</td>
+                                <td><input class="form-check-input" type="checkbox" checked></td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                            </tr>
+                            <tr>
+                                <td><span class="fuente-codigo">BD-402</span></td>
+                                <td class="text-start-custom fw-bold">Taller de Base de Datos</td>
+                                <td>09:00</td><td>-</td><td>09:00</td><td>09:00</td><td>09:00</td>
+                                <td><input class="form-check-input" type="checkbox" checked></td>
+                                <td><input class="form-check-input" type="checkbox" checked></td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                            </tr>
+                            <tr>
+                                <td><span class="fuente-codigo">RC-403</span></td>
+                                <td class="text-start-custom fw-bold">Redes de Computadoras Avanzadas</td>
+                                <td>-</td><td>10:00</td><td>10:00</td><td>10:00</td><td>10:00</td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                            </tr>
+                            <tr>
+                                <td><span class="fuente-codigo">PW-404</span></td>
+                                <td class="text-start-custom fw-bold">Programación Web Full-Stack</td>
+                                <td>11:00</td><td>11:00</td><td>-</td><td>11:00</td><td>11:00</td>
+                                <td><input class="form-check-input" type="checkbox" checked></td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                            </tr>
+                            <tr>
+                                <td><span class="fuente-codigo">SO-405</span></td>
+                                <td class="text-start-custom fw-bold">Sistemas Operativos (Linux)</td>
+                                <td>12:00</td><td>12:00</td><td>12:00</td><td>12:00</td><td>-</td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                            </tr>
+                            <tr>
+                                <td><span class="fuente-codigo">EN-406</span></td>
+                                <td class="text-start-custom fw-bold">Inglés Técnico</td>
+                                <td>13:00</td><td>13:00</td><td>13:00</td><td>-</td><td>13:00</td>
+                                <td><input class="form-check-input" type="checkbox" checked></td>
+                                <td><input class="form-check-input" type="checkbox" checked></td>
+                                <td><input class="form-check-input" type="checkbox" checked></td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                                <td><input class="form-check-input" type="checkbox"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="d-flex justify-content-end mt-4 gap-2">
+                    <button type="button" class="btn btn-outline-secondary">Descargar PDF</button>
+                    <button type="button" class="btn btn-primary px-4">Guardar Avance</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="bootstrap.bundle.min.js"></script>
+</body>
+</html>
